@@ -5,14 +5,20 @@
         <meta charset="utf-8">
         <link rel="stylesheet" href="./Content/css/style.css" media="screen">
         <link rel="stylesheet" href="./Content/css/styleprint.css" media="print">
-        <link rel="icon" type="image/x-icon" href="Content/imgs/Photos/favicon.ico">
+        <link rel="icon" type="image/x-icon" href="Content/imgs/icon/favicon.ico">
         <style>
         </style>
         <script>
             document.addEventListener('DOMContentLoaded', function() {
+                var random = 0
+                random = Math.floor(Math.random()* 2)
                 var videoPush = document.querySelector('#vidpush')
                 var videle = document.createElement('source')
-                videle.setAttribute('src', 'Content/video/Oblivion.mp4')
+                if (random == 0) {
+                    videle.setAttribute('src', 'Content/video/WelcomeVid.mp4')
+                } else {
+                    videle.setAttribute('src', 'Content/video/Oblivion.mp4')
+                }
                 videle.setAttribute('type', 'video/mp4')
                 videoPush.appendChild(videle);
             });

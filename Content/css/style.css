@@ -16,6 +16,7 @@ body{
     font-family:Arial, Helvetica, sans-serif;
     text-align: center;
     background-image: url(../imgs/bg/biggradient.jpg);
+    background-color: #444444;
 }
 nav{
     float: left;
@@ -116,6 +117,10 @@ tr:nth-child(even){
 }
 th{
     background-color: white;
+}
+
+video {
+    max-width: 100%;
 }
 @media only screen and (max-width: 1024px) {
     body{
