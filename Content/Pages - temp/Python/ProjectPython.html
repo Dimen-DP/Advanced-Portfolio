@@ -15,9 +15,9 @@
                 const star = document.getElementById('more')
                 let pytho = false
                 var python = document.createElement('a')
-                python.setAttribute('href', '../../../DownloadFiles/Java/Finch/CommandFinch.zip')
+                python.setAttribute('href', '../../../DownloadFiles/Python/rpg.zip')
                 python.setAttribute('download', '')
-                var pythonText = document.createTextNode('Download CommandFinch')
+                var pythonText = document.createTextNode('Download Python Battle Simulation')
                 star.addEventListener('click', function() {
                     if(pytho === false){
                         python.appendChild(pythonText);
@@ -26,25 +26,6 @@
                     } else {
                         moreSt.removeChild(python);
                         pytho = false
-                    }
-                });
-
-                var mS = document.querySelector('main')
-                var mSt = document.getElementById('bp')
-                const hoshi = document.getElementById('sim')
-                let Battle = false
-                var BatSim = document.createElement('a')
-                BatSim.setAttribute('href', '../../../DownloadFiles/Java/JustJava/BattleSimulator(Demo).zip')
-                BatSim.setAttribute('download', '')
-                var BatSimText = document.createTextNode('Download Battle Simulator(Demo)')
-                hoshi.addEventListener('click', function() {
-                    if(Battle === false){
-                        BatSim.appendChild(BatSimText);
-                        mSt.appendChild(BatSim);
-                        Battle = true
-                    } else {
-                        mSt.removeChild(BatSim);
-                        Battle = false
                     }
                 });
             });
@@ -64,7 +45,7 @@
                     </li>
                     <li>
                         <a
-                            href="../../pages/Projects/projects.html">Projects</a>
+                            href="../../Pages/Projects/projects.html">Projects</a>
                     </li>
                     <li>
                         <a href="../Forms/Questions.html">Questions</a>
@@ -75,21 +56,17 @@
                 </ul>
             </nav>
             <main>
-                <h2>This is a page for all of my Java related Projects</h2>
+                <h2>This is a page for all of my Python related Projects</h2>
                 <br>
                 <dl>
-                    <dt><h3>CommandFinch.Java</h3></dt>
-                    <dd>This is a Java File I made that allows you to control a Finch Robot. Felt like a good fit since I felt like I needed at least one
-                        Java program here since It's the language I am currently focusing on.
+                    <dt><h3>Battle Simulation</h3></dt>
+                    <dd>This is a text based battle Simulator all by me. there is a dedicated battle formula with damage rolls
+                    randomized enemies and enemy AI, a magic system, damage formula and revives. You play as
+                    <ruby>Player<rt>Pu-Rei-Ya</rt></ruby>, a village girl who went on an adventure to see the world(the rest in the README).
+                    <br>
                     <span id="more">Do you want to download?</span>
                     <br>
                     <span id="breakpoint"></span></dd>
-                    <dt><h3>Battle Simulator Demo</h3></dt>
-                    <dd>This is a remake of my python rpg simulator in java. So far it hasn't gone very far in terms of devlopment.
-                        But there are more features like elements, a new speed and turn system. And a magic and skill menu.
-                    <span id="sim">Do you want to download?</span>
-                    <br>
-                    <span id="bp"></span></dd>
                 </dl>
             </main>
             <footer>
