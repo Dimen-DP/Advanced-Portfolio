@@ -15,9 +15,8 @@
                 const star = document.getElementById('more')
                 let pytho = false
                 var python = document.createElement('a')
-                python.setAttribute('href', '../../../DownloadFiles/Java/Finch/CommandFinch.zip')
-                python.setAttribute('download', '')
-                var pythonText = document.createTextNode('Download CommandFinch')
+                python.setAttribute('href', 'CommandFinch.html')
+                var pythonText = document.createTextNode('Go to the CommandFinch download page')
                 star.addEventListener('click', function() {
                     if(pytho === false){
                         python.appendChild(pythonText);
@@ -79,8 +78,7 @@
                 <br>
                 <dl>
                     <dt><h3>CommandFinch.Java</h3></dt>
-                    <dd>This is a Java File I made that allows you to control a Finch Robot. Felt like a good fit since I felt like I needed at least one
-                        Java program here since It's the language I am currently focusing on.
+                    <dd>This is a group of files made to control(command) 2.0 finch robots, there are currently two versions of this file.
                     <span id="more">Do you want to download?</span>
                     <br>
                     <span id="breakpoint"></span></dd>
